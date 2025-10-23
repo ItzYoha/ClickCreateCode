@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Diwali Wishlist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="wishlist-page">
+
+    <div class="container">
+        <h1 class="app-title">Your Wishlist</h1>
+        
+        <div class="wishlist-actions">
+            <a href="index.html" class="action-button back-button">← Back to Gifts</a>
+            <button onclick="clearWishlist()" class="action-button clear-button">Clear All</button>
+        </div>
+
+        <div class="wishlist-table-container">
+            <table id="wishlist-table" class="wishlist-table">
+                <thead>
+                    <tr>
+                        <th>SNO</th>
+                        <th>Product Name</th>
+                        <th>Qty</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="wishlist-body">
+                    </tbody>
+            </table>
+        </div>
+
+        <div class="grand-total-box">
+            Grand Total: <span id="grand-total">₹ 0</span>
+        </div>
+
+        <button onclick="proceedToPurchase()" class="proceed-button" disabled>Proceed to Purchase</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

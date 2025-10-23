@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diwali Gift Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="index-page">
+
+    <div class="container">
+        <h1 class="app-title">Diwali Gift Finder </h1>
+        
+        <div class="countdown-box">
+            <p class="days-left-text">DAYS LEFT FOR DIWALI:</p>
+            <div id="countdown" class="countdown-timer"></div>
+        </div>
+        
+        <div class="filter-bar">
+            <select id="category-filter" class="filter-select" onchange="filterGifts()">
+                <option value="all">All Categories</option>
+                <option value="Kids">Kids</option>
+                <option value="Family">Family</option>
+                <option value="Friends">Friends</option>
+            </select>
+            
+            <select id="budget-filter" class="filter-select" onchange="filterGifts()">
+                <option value="all">All Budgets</option>
+                <option value="under500">Under ₹500</option>
+                <option value="500to1000">₹500 - ₹1,000</option>
+                <option value="over1000">Over ₹1,000</option>
+            </select>
+
+            <a href="wishlist.html" id="wishlist-btn" class="wishlist-button">
+                View Wishlist <span id="wishlist-count" class="wishlist-count-badge">0</span>
+            </a>
+        </div>
+
+        <h2 class="recommended-title">Recommended Gifts</h2>
+
+        <div id="gift-list" class="gift-grid">
+            </div>
+
+        <div class="diwali-greeting">
+            <p>Happy Diwali! May your festivities be bright and joyful.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
