@@ -1,18 +1,54 @@
-✨ Diwali Gift Finder (E-commerce Concept) This is a festive, interactive web application designed to help users easily find meaningful and affordable Diwali gifts for family, friends, and kids. Built according to the problem statement, the application focuses on delivering a smooth, engaging user experience with a professional, celebratory design.
+# Diwali Gift Finder
 
-🌟 Core Functionality and Features The application operates as a simple e-commerce gift discovery tool, centralizing key festive functions: 
-Categorized Gifting: All gifts are organized into three clear categories: Kids, Family, and Friends, making navigation straightforward. 
-Filtering Options: Users can easily narrow down the selection using two primary filters: 
-Filter by Category (Kids, Family, Friends). 
-Filter by Budget (e.g., Under ₹500, ₹500 - ₹1,000, Over ₹1,000).
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-Wishlist Management: A persistent Wishlist (Cart) feature allows users to collect and manage their gift ideas. 
-Key features include: 
-Dynamic quantity updates using plus/minus buttons. 
-Real-time calculation of the Grand Total. An option to completely Clear All items from the list. 
-Festive Engagement: A highly visible Countdown Timer displays the Days Left to Diwali, creating a sense of urgency and excitement.
+An interactive festive e-commerce frontend concept designed to help users discover, filter, and shortlist Diwali gifts for kids, family, and friends.
 
-🚀 Getting Started To run the application, ensure all files are in the correct structure and simply open the index.html file in your preferred web browser. 
-Application Flow: Gift Discovery: Start on index.html, use filters, and click "Add" to populate your wishlist. 
-Review Cart: Navigate to wishlist.html to review the total cost and manage quantities. 
-Complete Transaction: Clicking "Proceed to Purchase" simulates the checkout, automatically resets the wishlist (clears localStorage), and redirects to the thankyou.html page.
+---
+
+## Features
+
+- **Categorized Gifting:** Organizes gifts across three audiences—**Kids**, **Family**, and **Friends**.
+- **Dual Filtering:** Narrow gift options by **Category** and **Budget** (`Under ₹500`, `₹500 – ₹1,000`, `Over ₹1,000`).
+- **Persistent Wishlist / Cart:** Uses `localStorage` to retain shortlisted items across pages with:
+  - Dynamic quantity controls (`+` / `-`)
+  - Real-time Grand Total calculation
+  - One-click **Clear All** reset
+- **Festive Countdown Timer:** Displays a live countdown of days remaining until Diwali.
+- **Simulated Checkout Flow:** Resets the stored wishlist on confirmation and redirects to a dedicated confirmation screen.
+
+---
+
+## Project Structure
+
+```text
+diwali-gift-finder/
+└── Diwali_Gift_Finder/
+    ├── index.html       # Gift discovery & filtering catalog
+    ├── Wishlist.html    # Persistent cart & quantity management
+    ├── thankyou.html    # Checkout confirmation page
+    ├── script.js        # Filtering, countdown timer & localStorage cart logic
+    ├── style.css        # Festive responsive styling
+    └── Images/          # Product & festive assets
+```
+
+---
+
+## Getting Started
+
+No build step or package installation is required:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ItzYoha/diwali-gift-finder.git
+   ```
+2. Open `Diwali_Gift_Finder/index.html` directly in your web browser (or serve via VS Code Live Server).
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
